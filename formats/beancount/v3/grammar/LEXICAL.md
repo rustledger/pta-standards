@@ -65,7 +65,7 @@ Rules are listed in priority order (earlier wins ties).
 | 17 | `LINK` | `\^[A-Za-z0-9\-_/.]+` | | |
 | 18 | `KEY` | `[a-z][a-zA-Z0-9\-_]+` | `:` | At least two characters and immediately followed by `:`, which is then returned as `COLON`. Without the colon the word is an invalid run (`kk 1`, `k: 1`, `Kk: 1`). |
 | 19 | `ATAT` `AT` | `@@` `@` | | |
-| 20 | `LCURLCURL` `RCURLCURL` `LCURL` `RCURL` | `{{` `}}` `{` `}` | | |
+| 20 | `LCURLCURL` `RCURLCURL` `LCURL` `RCURL` | <span v-pre>`{{` `}}`</span> `{` `}` | | |
 | 21 | `COMMA` `TILDE` `PLUS` `MINUS` `SLASH` `LPAREN` `RPAREN` `PIPE` `ASTERISK` `COLON` `HASH` | `, ~ + - / ( ) \| * : #` | | |
 | 22 | `FLAG` | `[!&?%]` | | |
 | 23 | `CAPITAL` | `[A-Z]` | `[ \t\n]` | A single capital letter, used as a transaction or posting flag or as a one-letter currency. It must be followed by space, tab or LF: `P,`, `P:`, `P;`, `P` followed by CR, and `P` at end of input are invalid runs. |
