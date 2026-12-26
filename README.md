@@ -58,20 +58,20 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 <!-- CONFORMANCE-RESULTS-START -->
 ## Conformance Test Results
 
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 
 ### Beancount v3 Spec
 
 | Implementation | Version | Passed | Failed | Status |
 |---------------|---------|--------|--------|--------|
-| Python beancount | 3.2.3 | 266 | 3 | :x: |
+| Python beancount | 3.3.0.dev0 | 266 | 3 | :x: |
 | Rustledger | 0.25.0 | 268 | 1 | :x: |
 
 ### PTA Beancount v3 Addendum
 
 | Implementation | Version | Passed | Failed | Status |
 |---------------|---------|--------|--------|--------|
-| Python beancount | 3.2.3 | 2 | 3 | :x: |
+| Python beancount | 3.3.0.dev0 | 2 | 3 | :x: |
 | Rustledger | 0.25.0 | 3 | 2 | :x: |
 
 Tests run nightly against `main` branches. See [conformance documentation](formats/beancount/v3/conformance/) for details.
